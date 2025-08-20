@@ -1,0 +1,42 @@
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  width: 100%;
+  max-width: 400px;
+  color: white;
+}
+
+.auth-form h2 {
+  font-weight: 700;
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+  border: none;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  box-shadow: none;
+  border-color: #6c63ff;
+}
+
+.btn-primary, .btn-success {
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover, .btn-success:hover {
+  transform: scale(1.03);
+}
